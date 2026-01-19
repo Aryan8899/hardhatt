@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^4.9.6",
     "dotenv": "^17.2.3"
   }
 }
